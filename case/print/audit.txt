@@ -1,0 +1,104 @@
+====================================================================================================
+1. ROOM ROUND EACH PART (smallest gap to each shell; wants 0.2 unless it rests there)
+====================================================================================================
+  LCD                    front  0.000 (rests)     back  0.268          
+  PCB                    front  0.624             back  0.251          
+  screen flex            front  0.650             back  0.348          
+  screen flex rise       front  0.386             back  0.570          
+  USB-C                  front  1.950             back  0.050 (rests)  
+  back parts             front  2.129             back  0.630          
+  standoff L             front  2.129             back  0.350          
+  button L               front  2.898             back  0.794          
+  standoff R             front  2.129             back  0.350          
+  button R               front  2.898             back  0.794          
+  battery                front  0.049 (rests)     back  0.050 (rests)  
+  sensor PCB             front  5.512             back  0.030 (rests)  
+  sensor chip            front  4.762             back  2.425          
+  sensor parts           front  5.161             back  0.725          
+  sensor socket stubs    front  5.112             back  0.325          
+  switch                 front  4.758             back  0.000 (rests)  
+  switch lever           front  7.543             back  0.250          
+  switch pins            front  3.897             back  1.225          
+  wires and joints (soft or tiny; a wire may lie on the floor, so only the lid matters):
+  joint TP SCL           front  6.821             back  0.758
+  joint TP SDA           front  7.130             back  1.022
+  joint TP 3V3           front  7.130             back  1.022
+  joint TP GND           front  6.824             back  0.758
+  joint pad 0            front  1.330             back  1.338
+  joint pad 3            front  2.105             back  0.265
+  joint pad 3V3          front  2.203             back  0.477
+  joint pad G right      front  1.360             back  1.062
+  joint pad VBAT         front  2.082             back  0.205
+  joint pad G left 2     front  1.359             back  1.063
+  joint switch L         front  3.974             back  1.385
+  joint switch M         front  3.920             back  1.385
+  wire SDA               front  0.976             back  0.105
+  wire SCL               front  1.976             back  0.013
+  wire 3V3               front  2.176             back  0.000
+  wire GND               front  1.023             back  0.011
+  wire BAT+              front  1.592             back  1.318
+  wire VBAT              front  0.976             back  0.307
+  wire BAT-              front  1.039             back  0.436
+
+====================================================================================================
+2. LOWERED STRAIGHT IN? (each part swept up 30 mm; overlap with the back shell, mm3)
+====================================================================================================
+  LCD                    0.000
+  PCB                    0.000
+  screen flex            0.000
+  screen flex rise       0.000
+  USB-C                  0.000
+  back parts             0.000
+  standoff L             0.000
+  button L               0.000
+  standoff R             0.000
+  button R               0.000
+  battery                0.000
+  sensor PCB             0.000
+  sensor chip            0.000
+  switch                 0.000
+  switch pins            0.000
+
+====================================================================================================
+3. THE SHELLS AS SOLIDS
+====================================================================================================
+  front shell: 1 solid(s), valid True, 1.513 cm3
+  back shell: 1 solid(s), valid True, 2.541 cm3
+
+====================================================================================================
+5. WEIGHT, BALANCE, HANG
+====================================================================================================
+  SLA resin, 1.20 g/cm3: shells 4.9 g, all up about 11.5 g with wires and glue; centre of mass y 13.9 z -3.14; hanging free the face tips +7.3 deg (+ = turned up toward the wearer)
+  MJF PA12, 1.01 g/cm3: shells 4.1 g, all up about 10.7 g with wires and glue; centre of mass y 13.7 z -3.08; hanging free the face tips +7.4 deg (+ = turned up toward the wearer)
+
+====================================================================================================
+THE SHELLS AS FILES (case/out/shore/*.stl)
+====================================================================================================
+  front_shell: 29342 triangles, watertight True, bodies 1, volume 1.512 cm3, box 23.40 x 53.12 x 5.40
+  back_shell: 12574 triangles, watertight True, bodies 1, volume 2.541 cm3, box 23.40 x 53.12 x 7.95
+
+====================================================================================================
+WALL THICKNESS (rays through the shell; floor 0.8)
+====================================================================================================
+  front_shell: under 0.4: 8 mm2, under 0.6: 11 mm2, under 0.8: 61 mm2, under 1.0: 2316 mm2
+        1.6 mm2 near x  -5.49 y   6.88 z   0.00: thinnest 0.70, typical 0.75
+        1.4 mm2 near x   6.27 y  -6.19 z   0.00: thinnest 0.70, typical 0.76
+        1.3 mm2 near x  -1.89 y  -8.59 z   0.00: thinnest 0.70, typical 0.76
+        1.2 mm2 near x   8.68 y   1.56 z   0.00: thinnest 0.71, typical 0.75
+        1.2 mm2 near x  -6.23 y  -6.23 z   0.00: thinnest 0.70, typical 0.74
+        1.1 mm2 near x   2.98 y  -8.30 z   0.00: thinnest 0.71, typical 0.76
+        1.1 mm2 near x  -2.90 y   8.31 z   0.00: thinnest 0.70, typical 0.76
+        1.1 mm2 near x  -0.16 y  -8.80 z   0.00: thinnest 0.70, typical 0.75
+        1.0 mm2 near x   6.33 y   6.12 z   0.00: thinnest 0.70, typical 0.76
+        1.0 mm2 near x  -8.72 y   1.25 z   0.00: thinnest 0.70, typical 0.76
+        1.0 mm2 near x   9.55 y  18.57 z  -3.29: thinnest 0.03, typical 0.31
+        0.9 mm2 near x   9.55 y  22.95 z  -3.30: thinnest 0.01, typical 0.39
+        0.9 mm2 near x   8.24 y  -3.13 z   0.00: thinnest 0.70, typical 0.75
+        0.9 mm2 near x   8.78 y  -0.69 z   0.00: thinnest 0.70, typical 0.75
+        0.8 mm2 near x  -0.43 y   8.79 z   0.00: thinnest 0.70, typical 0.75
+        0.8 mm2 near x   3.46 y   8.10 z   0.00: thinnest 0.70, typical 0.75
+        0.8 mm2 near x   9.56 y  21.16 z  -3.30: thinnest 0.06, typical 0.34
+        0.8 mm2 near x  -8.60 y  -1.85 z   0.00: thinnest 0.70, typical 0.74
+  back_shell: under 0.4: 0 mm2, under 0.6: 1 mm2, under 0.8: 65 mm2, under 1.0: 1468 mm2
+
+PROBLEMS: none

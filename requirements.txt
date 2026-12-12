@@ -1,0 +1,15 @@
+# pip install -r requirements.txt   (Python 3.10 or newer)
+# The case (case/shore.py, case/shore_audit.py); versions as used to make case/print/
+build123d==0.13.0
+shapely==2.2.0
+numpy==2.5.4
+trimesh==5.2.0
+rtree==1.4.1
+# The firmware's build and the host tools (firmware/pendant/host/)
+platformio
+pyserial
+pillow
+matplotlib
+# Optional: the MicroPython wiring check (firmware/sensor_check.py)
+esptool
+mpremote

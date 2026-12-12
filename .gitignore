@@ -1,0 +1,21 @@
+# Build output
+.pio/
+.venv/
+__pycache__/
+*.pyc
+*.exe
+
+# The case scripts' output (python case/shore.py writes it; the printed files are in case/print/)
+case/out/
+
+# The PC harness's previews and review clips (host.exe + sheet.py, gif.py, clip.py)
+firmware/pendant/host/previews/
+firmware/pendant/host/review/
+
+# Wear-test and tap-study recordings (host/wear_pull.py, tap_study.py): a day is ~12 MB
+firmware/pendant/wear/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

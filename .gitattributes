@@ -1,0 +1,8 @@
+# Text stays LF in the repo and on disk
+* text=auto eol=lf
+
+# CAD and binaries: never diff or convert them
+*.stl binary
+*.step binary
+*.ttf binary
+*.jpg binary
